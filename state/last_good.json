@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-11-30",
+  "refreshed_on": "2026-12-04",
   "notified_on": "2026-11-30",
   "sports": {
     "f1": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -1679,7 +1679,7 @@
           "name": "Beaver Creek World Cup",
           "session": "Men's Downhill",
           "date": "2026-12-03",
-          "start": "2026-12-03T18:00:00Z",
+          "start": "2026-12-03T20:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Beaver Creek, USA",
@@ -2587,7 +2587,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -3645,7 +3645,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -4428,53 +4428,53 @@
           "stale_since": null
         },
         {
-          "uid": "eb9fddcd4c15f0a22a3f@sports-hub",
-          "name": "Bjelasnica World Cup",
+          "uid": "3ab05fff236d1aba4be3@sports-hub",
+          "name": "Jahorina World Cup",
           "session": "Women's Ski Cross",
           "date": "2027-02-06",
           "start": "2027-02-06T12:30:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Bjelasnica, BIH",
+          "location": "Jahorina, BIH",
           "tags": [],
           "source": null,
           "stale_since": null
         },
         {
-          "uid": "3e3ce78dff38aa299d1f@sports-hub",
-          "name": "Bjelasnica World Cup",
+          "uid": "1b59da08734028cd8001@sports-hub",
+          "name": "Jahorina World Cup",
           "session": "Men's Ski Cross",
           "date": "2027-02-06",
           "start": "2027-02-06T12:30:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Bjelasnica, BIH",
+          "location": "Jahorina, BIH",
           "tags": [],
           "source": null,
           "stale_since": null
         },
         {
-          "uid": "1079227b8ebe33c7b39f@sports-hub",
-          "name": "Bjelasnica World Cup",
+          "uid": "540772dce975cd8fc648@sports-hub",
+          "name": "Jahorina World Cup",
           "session": "Women's Ski Cross",
           "date": "2027-02-07",
           "start": "2027-02-07T12:30:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Bjelasnica, BIH",
+          "location": "Jahorina, BIH",
           "tags": [],
           "source": null,
           "stale_since": null
         },
         {
-          "uid": "e67844db068d3179e287@sports-hub",
-          "name": "Bjelasnica World Cup",
+          "uid": "2b97e89a0fe2e27eefe7@sports-hub",
+          "name": "Jahorina World Cup",
           "session": "Men's Ski Cross",
           "date": "2027-02-07",
           "start": "2027-02-07T12:30:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Bjelasnica, BIH",
+          "location": "Jahorina, BIH",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -4963,7 +4963,7 @@
       ]
     },
     "biathlon": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "3b561f62bd6834efca7c@sports-hub",
@@ -5410,7 +5410,7 @@
       ]
     },
     "wec": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5545,7 +5545,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5651,7 +5651,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5809,7 +5809,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5957,7 +5957,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -8302,7 +8302,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8372,7 +8372,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8429,7 +8429,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9565,7 +9565,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9612,7 +9612,7 @@
       "fetched_on": "2026-11-30",
       "events": [
         {
-          "uid": "7ce8c30d6571ff43532c@sports-hub",
+          "uid": "3c80ad4a72787ab69379@sports-hub",
           "name": "Ireland v England",
           "session": "Six Nations",
           "date": "2027-02-05",
@@ -9625,7 +9625,7 @@
           "stale_since": null
         },
         {
-          "uid": "b46d8002cbd1ff5d8c45@sports-hub",
+          "uid": "48a4f039899af46e6b8b@sports-hub",
           "name": "Italy v Ireland",
           "session": "Six Nations",
           "date": "2027-02-13",
@@ -9638,7 +9638,7 @@
           "stale_since": null
         },
         {
-          "uid": "92daea0b647c6ba3d98d@sports-hub",
+          "uid": "1403e78bd19ad8e869ae@sports-hub",
           "name": "Wales v Ireland",
           "session": "Six Nations",
           "date": "2027-02-20",
@@ -9651,7 +9651,7 @@
           "stale_since": null
         },
         {
-          "uid": "2d7481fef3cc6ad756bf@sports-hub",
+          "uid": "65cc0dd82db266893100@sports-hub",
           "name": "Scotland v Ireland",
           "session": "Six Nations",
           "date": "2027-03-05",
@@ -9664,7 +9664,7 @@
           "stale_since": null
         },
         {
-          "uid": "3ae13a68aa30fd647e3d@sports-hub",
+          "uid": "3b79c63b3cd5251a8f9d@sports-hub",
           "name": "Ireland v France",
           "session": "Six Nations",
           "date": "2027-03-13",
@@ -9679,7 +9679,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9736,7 +9736,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9845,7 +9845,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -9967,7 +9967,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10143,7 +10143,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10174,7 +10174,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-11-30",
+      "fetched_on": "2026-12-04",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
