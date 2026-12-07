@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-12-04",
-  "notified_on": "2026-11-30",
+  "refreshed_on": "2026-12-07",
+  "notified_on": "2026-12-07",
   "sports": {
     "f1": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -1779,11 +1779,11 @@
           "stale_since": null
         },
         {
-          "uid": "39ae235bf7bf97444414@sports-hub",
+          "uid": "6ed4e271a32771b8d787@sports-hub",
           "name": "Val Gardena-Groeden Südtirol World Cup",
-          "session": "Men's Super G",
-          "date": "2026-12-18",
-          "start": "2026-12-18T11:00:00Z",
+          "session": "Men's Downhill",
+          "date": "2026-12-17",
+          "start": "2026-12-17T11:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Gardena-Groeden Südtirol, ITA",
@@ -1797,6 +1797,19 @@
           "session": "Men's Downhill",
           "date": "2026-12-19",
           "start": "2026-12-19T11:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Val Gardena-Groeden Südtirol, ITA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "39ae235bf7bf97444414@sports-hub",
+          "name": "Val Gardena-Groeden Südtirol World Cup",
+          "session": "Men's Super G",
+          "date": "2026-12-18",
+          "start": "2026-12-18T11:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Gardena-Groeden Südtirol, ITA",
@@ -2587,7 +2600,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -2698,7 +2711,7 @@
           "name": "Mylin World Cup",
           "session": "Men's Parallel Giant Slalom",
           "date": "2026-12-05",
-          "start": "2026-12-05T04:00:00Z",
+          "start": "2026-12-05T04:15:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Mylin, CHN",
@@ -2724,7 +2737,7 @@
           "name": "Mylin World Cup",
           "session": "Men's Parallel Giant Slalom",
           "date": "2026-12-06",
-          "start": "2026-12-06T04:00:00Z",
+          "start": "2026-12-06T04:15:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Mylin, CHN",
@@ -3645,7 +3658,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -4963,86 +4976,8 @@
       ]
     },
     "biathlon": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
-        {
-          "uid": "3b561f62bd6834efca7c@sports-hub",
-          "name": "Hochfilzen World Cup",
-          "session": "Women's 7.5km Sprint",
-          "date": "2026-12-04",
-          "start": "2026-12-04T10:25:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Hochfilzen, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "5fc3dabc1103f939212d@sports-hub",
-          "name": "Hochfilzen World Cup",
-          "session": "Men's 10km Sprint",
-          "date": "2026-12-04",
-          "start": "2026-12-04T13:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Hochfilzen, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "91d316c85f8917c9c367@sports-hub",
-          "name": "Hochfilzen World Cup",
-          "session": "Women's 10km Pursuit",
-          "date": "2026-12-05",
-          "start": "2026-12-05T11:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Hochfilzen, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "1707c3445d783ab1f16f@sports-hub",
-          "name": "Hochfilzen World Cup",
-          "session": "Men's 12.5km Pursuit",
-          "date": "2026-12-05",
-          "start": "2026-12-05T13:30:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Hochfilzen, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "65cf8e96bfa65161c1e1@sports-hub",
-          "name": "Hochfilzen World Cup",
-          "session": "Women's 4x6km Relay",
-          "date": "2026-12-06",
-          "start": "2026-12-06T10:30:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Hochfilzen, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "d4993229b7e3e829e532@sports-hub",
-          "name": "Hochfilzen World Cup",
-          "session": "Men's 4x7.5km Relay",
-          "date": "2026-12-06",
-          "start": "2026-12-06T13:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Hochfilzen, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
         {
           "uid": "c2476c7e06b8715b850b@sports-hub",
           "name": "Le Grand Bornand World Cup",
@@ -5410,7 +5345,7 @@
       ]
     },
     "wec": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5545,7 +5480,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5651,7 +5586,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5809,7 +5744,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5957,7 +5892,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -8302,7 +8237,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8372,7 +8307,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8429,7 +8364,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9565,7 +9500,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9679,7 +9614,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9736,7 +9671,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9845,7 +9780,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -9913,8 +9848,8 @@
           "stale_since": null
         },
         {
-          "uid": "a31be01c06ba836b2e7b@sports-hub",
-          "name": "ISU Short Track European Championships",
+          "uid": "4385bf71d09fa10814f0@sports-hub",
+          "name": "ISU Short Track European Championships Dresden",
           "session": null,
           "date": "2027-01-15",
           "start": null,
@@ -9967,7 +9902,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10143,7 +10078,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10174,7 +10109,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-12-04",
+      "fetched_on": "2026-12-07",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
