@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-12-07",
+  "refreshed_on": "2026-12-10",
   "notified_on": "2026-12-07",
   "sports": {
     "f1": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -2600,7 +2600,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -2772,32 +2772,6 @@
           "stale_since": null
         },
         {
-          "uid": "0e3b3a8be3465874777f@sports-hub",
-          "name": "Breckenridge World Cup",
-          "session": "Women's Slopestyle",
-          "date": "2026-12-13",
-          "start": "2026-12-13T19:00:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Breckenridge, USA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "452502b980f88642608d@sports-hub",
-          "name": "Breckenridge World Cup",
-          "session": "Men's Slopestyle",
-          "date": "2026-12-13",
-          "start": "2026-12-13T19:00:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Breckenridge, USA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
           "uid": "ed6681cc4497599d622d@sports-hub",
           "name": "Cervinia World Cup",
           "session": "Women's Snowboard Cross",
@@ -2850,6 +2824,32 @@
           "stale_since": null
         },
         {
+          "uid": "0e3b3a8be3465874777f@sports-hub",
+          "name": "Breckenridge World Cup",
+          "session": "Women's Slopestyle",
+          "date": "2026-12-13",
+          "start": "2026-12-13T19:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Breckenridge, USA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "452502b980f88642608d@sports-hub",
+          "name": "Breckenridge World Cup",
+          "session": "Men's Slopestyle",
+          "date": "2026-12-13",
+          "start": "2026-12-13T19:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Breckenridge, USA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
           "uid": "69f3a4fbf92dc50808d1@sports-hub",
           "name": "Cortina d'Ampezzo World Cup",
           "session": "Women's Parallel Giant Slalom",
@@ -2880,7 +2880,7 @@
           "name": "Carezza World Cup",
           "session": "Women's Parallel Giant Slalom",
           "date": "2026-12-17",
-          "start": "2026-12-17T12:00:00Z",
+          "start": "2026-12-17T12:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Carezza, ITA",
@@ -2893,7 +2893,7 @@
           "name": "Carezza World Cup",
           "session": "Men's Parallel Giant Slalom",
           "date": "2026-12-17",
-          "start": "2026-12-17T12:00:00Z",
+          "start": "2026-12-17T12:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Carezza, ITA",
@@ -3658,7 +3658,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -3717,7 +3717,7 @@
           "name": "Val Thorens World Cup",
           "session": "Women's Ski Cross",
           "date": "2026-12-10",
-          "start": "2026-12-10T11:30:00Z",
+          "start": "2026-12-10T11:54:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Thorens, FRA",
@@ -3743,7 +3743,7 @@
           "name": "Val Thorens World Cup",
           "session": "Women's Ski Cross",
           "date": "2026-12-11",
-          "start": "2026-12-11T10:30:00Z",
+          "start": "2026-12-11T10:50:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Thorens, FRA",
@@ -4976,7 +4976,7 @@
       ]
     },
     "biathlon": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "c2476c7e06b8715b850b@sports-hub",
@@ -5345,7 +5345,7 @@
       ]
     },
     "wec": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5480,7 +5480,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5586,7 +5586,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5744,7 +5744,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5892,7 +5892,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -7111,7 +7111,7 @@
           "start": "2027-02-07T20:30:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "TBD",
+          "location": "UBS Arena, Elmont, NY",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -8237,7 +8237,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8307,7 +8307,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8364,7 +8364,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9500,7 +9500,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9614,7 +9614,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9671,7 +9671,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9780,7 +9780,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -9902,7 +9902,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10078,7 +10078,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10109,7 +10109,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-12-07",
+      "fetched_on": "2026-12-10",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
