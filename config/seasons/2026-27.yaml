@@ -107,6 +107,8 @@ sports:
 
   # Researched 2026-10-24. The Pan Continentals are replaced by the new World
   # Championship Qualifiers. Hosts marked TBA have no location yet.
+  # Venues corrected 2026-11-29: World Mixed Doubles (Jan) is in Penticton and
+  # World Mixed (Apr, four-player teams) is in Kelowna. They are separate events.
   curling-intl:
     returns: Returns Oct 2027
     offseason_note: World Curling's next season starts with the October qualifiers and the European Championships.
@@ -115,11 +117,11 @@ sports:
       - { name: European Curling Championships, date: 2026-10-27, end_date: 2026-11-01, location: "Ostrava, Czechia", source: "https://worldcurling.org/events/" }
       - { name: World Championship Qualifier (Men), date: 2026-11-08, end_date: 2026-11-13, location: "Aberdeen, Scotland", source: "https://worldcurling.org/2026/06/wcq2026-host-announcement/" }
       - { name: World Championship Qualifier (Women), date: 2026-11-21, end_date: 2026-11-26, location: "Östersund, Sweden", source: "https://worldcurling.org/2026/06/wcq2026-host-announcement/" }
-      - { name: World Mixed Doubles Curling Championship, date: 2027-01-04, end_date: 2027-01-10, location: "Lohja, Finland", source: "https://results.worldcurling.org/Championship/Year/2026" }
+      - { name: World Mixed Doubles Curling Championship, date: 2027-01-04, end_date: 2027-01-10, location: "Penticton, BC, Canada", source: "https://results.worldcurling.org/Championship/Year/2026" }
       - { name: World Junior Curling Championships, date: 2027-02-06, end_date: 2027-02-14, location: "Aberdeen, Scotland", source: "https://worldcurling.org/2026/06/wcq2026-host-announcement/" }
       - { name: "World Women's Curling Championship", date: 2027-03-13, end_date: 2027-03-21, location: Host TBA, source: "https://results.worldcurling.org/Championship/Year/2026" }
       - { name: "World Men's Curling Championship", date: 2027-03-26, end_date: 2027-04-04, location: "Saint John, NB, Canada", source: "https://results.worldcurling.org/Championship/Year/2026" }
-      - { name: World Mixed Curling Championship, date: 2027-04-03, end_date: 2027-04-10, location: "Penticton, BC, Canada", source: "https://worldcurling.org/events/" }
+      - { name: World Mixed Curling Championship, date: 2027-04-03, end_date: 2027-04-10, location: "Kelowna, BC, Canada", source: "https://worldcurling.org/events/" }
       - { name: World Mixed Doubles Qualification Event, date: 2027-04-10, end_date: 2027-04-17, location: "Winnipeg, MB, Canada", source: "https://results.worldcurling.org/Championship/Year/2026" }
       - { name: World Senior Curling Championships, date: 2027-04-24, end_date: 2027-05-01, location: Host TBA, source: "https://results.worldcurling.org/Championship/Year/2026" }
 
