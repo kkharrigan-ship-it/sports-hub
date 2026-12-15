@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-12-10",
-  "notified_on": "2026-12-07",
+  "refreshed_on": "2026-12-14",
+  "notified_on": "2026-12-14",
   "sports": {
     "f1": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -1731,7 +1731,7 @@
           "name": "Beaver Creek World Cup",
           "session": "Women's Downhill",
           "date": "2026-12-12",
-          "start": "2026-12-12T18:00:00Z",
+          "start": "2026-12-12T18:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Beaver Creek, USA",
@@ -2600,7 +2600,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -2776,7 +2776,7 @@
           "name": "Cervinia World Cup",
           "session": "Women's Snowboard Cross",
           "date": "2026-12-12",
-          "start": "2026-12-12T09:45:00Z",
+          "start": "2026-12-12T08:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Cervinia, ITA",
@@ -2802,7 +2802,7 @@
           "name": "Cervinia World Cup",
           "session": "Women's Snowboard Cross",
           "date": "2026-12-13",
-          "start": "2026-12-13T09:45:00Z",
+          "start": "2026-12-13T10:15:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Cervinia, ITA",
@@ -2815,7 +2815,7 @@
           "name": "Cervinia World Cup",
           "session": "Men's Snowboard Cross",
           "date": "2026-12-13",
-          "start": "2026-12-13T09:45:00Z",
+          "start": "2026-12-13T11:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Cervinia, ITA",
@@ -2867,7 +2867,7 @@
           "name": "Cortina d'Ampezzo World Cup",
           "session": "Men's Parallel Giant Slalom",
           "date": "2026-12-12",
-          "start": "2026-12-12T16:30:00Z",
+          "start": "2026-12-12T16:45:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Cortina d'Ampezzo, ITA",
@@ -3658,7 +3658,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -3739,11 +3739,11 @@
           "stale_since": null
         },
         {
-          "uid": "e77add4d7fc1a93c7cf4@sports-hub",
+          "uid": "1c18b1f1e62937b509de@sports-hub",
           "name": "Val Thorens World Cup",
           "session": "Women's Ski Cross",
-          "date": "2026-12-11",
-          "start": "2026-12-11T10:50:00Z",
+          "date": "2026-12-12",
+          "start": "2026-12-12T12:39:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Thorens, FRA",
@@ -3752,11 +3752,11 @@
           "stale_since": null
         },
         {
-          "uid": "94d4b90fd8eaca5dbf1f@sports-hub",
+          "uid": "1516fd2e2f5a25ecefd7@sports-hub",
           "name": "Val Thorens World Cup",
           "session": "Men's Ski Cross",
-          "date": "2026-12-11",
-          "start": "2026-12-11T10:30:00Z",
+          "date": "2026-12-12",
+          "start": "2026-12-12T12:15:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Thorens, FRA",
@@ -3821,7 +3821,7 @@
           "name": "Ruka World Cup",
           "session": "Women's Moguls",
           "date": "2026-12-12",
-          "start": "2026-12-12T10:15:00Z",
+          "start": "2026-12-12T08:45:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Ruka, FIN",
@@ -3834,7 +3834,7 @@
           "name": "Ruka World Cup",
           "session": "Men's Moguls",
           "date": "2026-12-12",
-          "start": "2026-12-12T15:45:00Z",
+          "start": "2026-12-12T13:45:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Ruka, FIN",
@@ -4976,86 +4976,8 @@
       ]
     },
     "biathlon": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
-        {
-          "uid": "c2476c7e06b8715b850b@sports-hub",
-          "name": "Le Grand Bornand World Cup",
-          "session": "Women's 7.5km Sprint",
-          "date": "2026-12-10",
-          "start": "2026-12-10T13:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Le Grand Bornand, FRA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "85adb4a3435f6855efaa@sports-hub",
-          "name": "Le Grand Bornand World Cup",
-          "session": "Men's 10km Sprint",
-          "date": "2026-12-11",
-          "start": "2026-12-11T13:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Le Grand Bornand, FRA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "e7b86846083ca3f92ea2@sports-hub",
-          "name": "Le Grand Bornand World Cup",
-          "session": "Women's 10km Pursuit",
-          "date": "2026-12-12",
-          "start": "2026-12-12T11:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Le Grand Bornand, FRA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "b34c021fc54847b4c7c9@sports-hub",
-          "name": "Le Grand Bornand World Cup",
-          "session": "Men's 12.5km Pursuit",
-          "date": "2026-12-12",
-          "start": "2026-12-12T13:45:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Le Grand Bornand, FRA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "1cfe8a5e2d9e1fac2ee3@sports-hub",
-          "name": "Le Grand Bornand World Cup",
-          "session": "Women's 12.5km Mass Start",
-          "date": "2026-12-13",
-          "start": "2026-12-13T11:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Le Grand Bornand, FRA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "691cff7dc07c2b4fc5d1@sports-hub",
-          "name": "Le Grand Bornand World Cup",
-          "session": "Men's 15km Mass Start",
-          "date": "2026-12-13",
-          "start": "2026-12-13T13:45:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Le Grand Bornand, FRA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
         {
           "uid": "24997a3d826a4c53bb27@sports-hub",
           "name": "Pokljuka World Cup",
@@ -5341,11 +5263,167 @@
           "tags": [],
           "source": null,
           "stale_since": null
+        },
+        {
+          "uid": "7670481a0d304c561fea@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Mixed Relay (M+W)",
+          "date": "2027-02-10",
+          "start": "2027-02-10T15:10:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "c212168531f42362047f@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Men's 10km Sprint",
+          "date": "2027-02-12",
+          "start": "2027-02-12T15:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "dede8925cd5d8603a1d8@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Women's 7.5km Sprint",
+          "date": "2027-02-13",
+          "start": "2027-02-13T16:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "53e7c0ce838379af992a@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Men's 12.5km Pursuit",
+          "date": "2027-02-14",
+          "start": "2027-02-14T15:05:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "c19bde77eaa87dadc10f@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Women's 10km Pursuit",
+          "date": "2027-02-14",
+          "start": "2027-02-14T17:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "c2f812c50c66e69849d0@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Single Mixed Relay (M+W)",
+          "date": "2027-02-16",
+          "start": "2027-02-16T16:10:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "d8586f527f0f700afe44@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Men's 20km Individual",
+          "date": "2027-02-17",
+          "start": "2027-02-17T16:10:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "e7d35ee6eeed86e3ded2@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Women's 15km Individual",
+          "date": "2027-02-18",
+          "start": "2027-02-18T16:10:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "f5212db9ba14c66de4ea@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Men's 4x7.5km Relay",
+          "date": "2027-02-19",
+          "start": "2027-02-19T16:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "ce8c589a67e061e9fb51@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Women's 4x6km Relay",
+          "date": "2027-02-20",
+          "start": "2027-02-20T16:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "4a9275988b5d2a759bd2@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Men's 15km Mass Start",
+          "date": "2027-02-21",
+          "start": "2027-02-21T14:45:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "8c2e4725c8981efa8a05@sports-hub",
+          "name": "Otepaa World Championships",
+          "session": "Women's 12.5km Mass Start",
+          "date": "2027-02-21",
+          "start": "2027-02-21T17:10:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Otepaa, EST",
+          "tags": [],
+          "source": null,
+          "stale_since": null
         }
       ]
     },
     "wec": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5480,7 +5558,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5586,7 +5664,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5744,7 +5822,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5892,7 +5970,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -8237,7 +8315,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8307,7 +8385,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8317,7 +8395,7 @@
           "start": null,
           "all_day": true,
           "end_date": "2027-02-28",
-          "location": "TBC, Mexico",
+          "location": "Zapopan, Mexico",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -8330,7 +8408,7 @@
           "start": null,
           "all_day": true,
           "end_date": "2027-03-07",
-          "location": "Mexico",
+          "location": "Veracruz, Mexico",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -8364,7 +8442,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9212,13 +9290,39 @@
           "stale_since": null
         },
         {
-          "uid": "4cb1318acaa10f6b0e9c@sports-hub",
+          "uid": "8bcfbde97ef942e75415@sports-hub",
           "name": "Grand Prix of Thailand",
-          "session": null,
-          "date": "2027-03-05",
-          "start": null,
-          "all_day": true,
-          "end_date": "2027-03-07",
+          "session": "Qualifying",
+          "date": "2027-03-06",
+          "start": "2027-03-06T05:25:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Chang International Circuit, Thailand",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "2f0418bf829bb097d400@sports-hub",
+          "name": "Grand Prix of Thailand",
+          "session": "Sprint",
+          "date": "2027-03-06",
+          "start": "2027-03-06T09:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Chang International Circuit, Thailand",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "e86490f3aa618f886bef@sports-hub",
+          "name": "Grand Prix of Thailand",
+          "session": "Race",
+          "date": "2027-03-07",
+          "start": "2027-03-07T08:00:00Z",
+          "all_day": false,
+          "end_date": null,
           "location": "Chang International Circuit, Thailand",
           "tags": [],
           "source": null,
@@ -9500,7 +9604,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9614,7 +9718,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9671,7 +9775,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9780,7 +9884,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -9902,7 +10006,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10078,7 +10182,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10109,7 +10213,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-12-10",
+      "fetched_on": "2026-12-14",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
