@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-12-14",
+  "refreshed_on": "2026-12-17",
   "notified_on": "2026-12-14",
   "sports": {
     "f1": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -2600,7 +2600,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -2893,7 +2893,7 @@
           "name": "Carezza World Cup",
           "session": "Men's Parallel Giant Slalom",
           "date": "2026-12-17",
-          "start": "2026-12-17T12:30:00Z",
+          "start": "2026-12-17T12:45:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Carezza, ITA",
@@ -3658,7 +3658,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -3869,11 +3869,37 @@
           "stale_since": null
         },
         {
+          "uid": "46ad94e4c110a7d98893@sports-hub",
+          "name": "3 Zinnen Dolomites World Cup",
+          "session": "Women's Ski Cross",
+          "date": "2026-12-18",
+          "start": "2026-12-18T09:54:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "3 Zinnen Dolomites, ITA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "5f897949cb8f47a118aa@sports-hub",
+          "name": "3 Zinnen Dolomites World Cup",
+          "session": "Men's Ski Cross",
+          "date": "2026-12-18",
+          "start": "2026-12-18T09:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "3 Zinnen Dolomites, ITA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
           "uid": "9f1b98248bfd4670b0ec@sports-hub",
           "name": "3 Zinnen Dolomites World Cup",
           "session": "Women's Ski Cross",
           "date": "2026-12-19",
-          "start": "2026-12-19T09:15:00Z",
+          "start": "2026-12-19T09:39:00Z",
           "all_day": false,
           "end_date": null,
           "location": "3 Zinnen Dolomites, ITA",
@@ -3887,32 +3913,6 @@
           "session": "Men's Ski Cross",
           "date": "2026-12-19",
           "start": "2026-12-19T09:15:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "3 Zinnen Dolomites, ITA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "1c650aeb158c3ac0d2ce@sports-hub",
-          "name": "3 Zinnen Dolomites World Cup",
-          "session": "Women's Ski Cross",
-          "date": "2026-12-20",
-          "start": "2026-12-20T10:00:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "3 Zinnen Dolomites, ITA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "c6b1cf856740f2617537@sports-hub",
-          "name": "3 Zinnen Dolomites World Cup",
-          "session": "Men's Ski Cross",
-          "date": "2026-12-20",
-          "start": "2026-12-20T10:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "3 Zinnen Dolomites, ITA",
@@ -4976,7 +4976,7 @@
       ]
     },
     "biathlon": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "24997a3d826a4c53bb27@sports-hub",
@@ -5423,7 +5423,7 @@
       ]
     },
     "wec": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5558,7 +5558,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5664,7 +5664,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5822,7 +5822,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5970,7 +5970,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -7553,7 +7553,7 @@
           "start": "2027-02-28T00:00:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "TBD",
+          "location": "TD Garden, Boston, MA",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -8315,7 +8315,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8385,7 +8385,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8442,7 +8442,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9604,7 +9604,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9718,7 +9718,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9775,7 +9775,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9884,7 +9884,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -10006,7 +10006,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10182,7 +10182,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10213,7 +10213,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-12-14",
+      "fetched_on": "2026-12-17",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
