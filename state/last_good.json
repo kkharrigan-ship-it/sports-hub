@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-12-17",
-  "notified_on": "2026-12-14",
+  "refreshed_on": "2026-12-21",
+  "notified_on": "2026-12-21",
   "sports": {
     "f1": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -1796,7 +1796,7 @@
           "name": "Val Gardena-Groeden Südtirol World Cup",
           "session": "Men's Downhill",
           "date": "2026-12-19",
-          "start": "2026-12-19T11:00:00Z",
+          "start": "2026-12-19T12:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Gardena-Groeden Südtirol, ITA",
@@ -1809,7 +1809,7 @@
           "name": "Val Gardena-Groeden Südtirol World Cup",
           "session": "Men's Super G",
           "date": "2026-12-18",
-          "start": "2026-12-18T11:00:00Z",
+          "start": "2026-12-18T12:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Gardena-Groeden Südtirol, ITA",
@@ -2156,6 +2156,19 @@
           "stale_since": null
         },
         {
+          "uid": "651041b926c776f9d34c@sports-hub",
+          "name": "Kronplatz World Cup",
+          "session": "Women's Giant Slalom",
+          "date": "2027-01-20",
+          "start": "2027-01-20T09:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Kronplatz, ITA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
           "uid": "e0478f70f0cfd2a5f646@sports-hub",
           "name": "Kitzbuehel World Cup",
           "session": "Men's Super G",
@@ -2195,11 +2208,11 @@
           "stale_since": null
         },
         {
-          "uid": "5f9f8d0a90c14167eeca@sports-hub",
+          "uid": "6642f47bcb3c91b86b7e@sports-hub",
           "name": "Jasna World Cup",
-          "session": "Women's Slalom",
-          "date": "2027-01-24",
-          "start": "2027-01-24T08:30:00Z",
+          "session": "Women's Giant Slalom",
+          "date": "2027-01-23",
+          "start": "2027-01-23T09:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Jasna, SVK",
@@ -2208,11 +2221,11 @@
           "stale_since": null
         },
         {
-          "uid": "6642f47bcb3c91b86b7e@sports-hub",
+          "uid": "5f9f8d0a90c14167eeca@sports-hub",
           "name": "Jasna World Cup",
-          "session": "Women's Giant Slalom",
-          "date": "2027-01-23",
-          "start": "2027-01-23T09:00:00Z",
+          "session": "Women's Slalom",
+          "date": "2027-01-24",
+          "start": "2027-01-24T08:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Jasna, SVK",
@@ -2312,11 +2325,11 @@
           "stale_since": null
         },
         {
-          "uid": "d74a92ca6352ddba4fb2@sports-hub",
+          "uid": "6f4e20f66b1385c54b24@sports-hub",
           "name": "Lenzerheide World Cup",
           "session": "Women's Super G",
-          "date": "2027-02-21",
-          "start": "2027-02-21T11:00:00Z",
+          "date": "2027-02-20",
+          "start": "2027-02-20T11:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Lenzerheide, SUI",
@@ -2325,11 +2338,11 @@
           "stale_since": null
         },
         {
-          "uid": "6f4e20f66b1385c54b24@sports-hub",
+          "uid": "d74a92ca6352ddba4fb2@sports-hub",
           "name": "Lenzerheide World Cup",
           "session": "Women's Super G",
-          "date": "2027-02-20",
-          "start": "2027-02-20T11:00:00Z",
+          "date": "2027-02-21",
+          "start": "2027-02-21T11:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Lenzerheide, SUI",
@@ -2600,7 +2613,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -2945,7 +2958,7 @@
           "name": "Davos World Cup",
           "session": "Men's Parallel Slalom",
           "date": "2026-12-19",
-          "start": "2026-12-19T16:45:00Z",
+          "start": "2026-12-19T17:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Davos, SUI",
@@ -3658,7 +3671,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -3973,45 +3986,6 @@
           "stale_since": null
         },
         {
-          "uid": "8e7430d152189ecfea4b@sports-hub",
-          "name": "Lac-Beauport World Cup",
-          "session": "Women's Aerials",
-          "date": "2027-01-10",
-          "start": "2027-01-10T16:45:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Lac-Beauport, CAN",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "adba7ce3cc7ed11de676@sports-hub",
-          "name": "Lac-Beauport World Cup",
-          "session": "Men's Aerials",
-          "date": "2027-01-10",
-          "start": "2027-01-10T19:00:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Lac-Beauport, CAN",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "422eede9495e57ff17e5@sports-hub",
-          "name": "Lac-Beauport World Cup",
-          "session": "Mixed Aerials Team",
-          "date": "2027-01-09",
-          "start": null,
-          "all_day": true,
-          "end_date": null,
-          "location": "Lac-Beauport, CAN",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
           "uid": "e3a39da6059b0a1240c0@sports-hub",
           "name": "Laax World Cup",
           "session": "Women's Freeski Slopestyle",
@@ -4306,6 +4280,45 @@
           "all_day": false,
           "end_date": null,
           "location": "Waterville Valley, USA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "84504bf5cb61e6425f5f@sports-hub",
+          "name": "Lac-Beauport World Cup",
+          "session": "Women's Aerials",
+          "date": "2027-01-23",
+          "start": "2027-01-23T17:45:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Lac-Beauport, CAN",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "73c917b4ebbc52eeacf1@sports-hub",
+          "name": "Lac-Beauport World Cup",
+          "session": "Men's Aerials",
+          "date": "2027-01-23",
+          "start": "2027-01-23T19:45:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Lac-Beauport, CAN",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "d7bd5d90e9ad7b14182c@sports-hub",
+          "name": "Lac-Beauport World Cup",
+          "session": "Mixed Aerials Team",
+          "date": "2027-01-22",
+          "start": null,
+          "all_day": true,
+          "end_date": null,
+          "location": "Lac-Beauport, CAN",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -5423,7 +5436,7 @@
       ]
     },
     "wec": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5558,7 +5571,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5664,7 +5677,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5822,7 +5835,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5970,7 +5983,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -8315,7 +8328,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8385,7 +8398,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8442,7 +8455,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9604,7 +9617,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9718,7 +9731,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9775,7 +9788,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9862,7 +9875,7 @@
           "date": "2027-02-05",
           "start": null,
           "all_day": true,
-          "end_date": "2027-02-08",
+          "end_date": "2027-02-07",
           "location": "Calgary, Canada",
           "tags": [],
           "source": null,
@@ -9884,7 +9897,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -10006,7 +10019,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10182,7 +10195,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10213,7 +10226,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-12-17",
+      "fetched_on": "2026-12-21",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
