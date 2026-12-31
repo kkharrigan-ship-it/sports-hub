@@ -1,9 +1,9 @@
 {
-  "refreshed_on": "2026-12-28",
+  "refreshed_on": "2026-12-31",
   "notified_on": "2026-12-28",
   "sports": {
     "f1": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "40fb5583d6075d28d82c@sports-hub",
@@ -1503,7 +1503,7 @@
       ]
     },
     "alpine": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "0e50e9fb9f1eeaa984c4@sports-hub",
@@ -1532,19 +1532,6 @@
           "stale_since": null
         },
         {
-          "uid": "7f96a3b3806a3f008f34@sports-hub",
-          "name": "Levi World Cup",
-          "session": "Men's Slalom",
-          "date": "2026-11-15",
-          "start": "2026-11-15T09:00:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Levi, FIN",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
           "uid": "734de803fc26781bdecb@sports-hub",
           "name": "Levi World Cup",
           "session": "Women's Slalom",
@@ -1558,14 +1545,14 @@
           "stale_since": null
         },
         {
-          "uid": "f81abc53ecf83ac37b91@sports-hub",
-          "name": "Gurgl World Cup",
+          "uid": "7f96a3b3806a3f008f34@sports-hub",
+          "name": "Levi World Cup",
           "session": "Men's Slalom",
-          "date": "2026-11-22",
-          "start": "2026-11-22T09:30:00Z",
+          "date": "2026-11-15",
+          "start": "2026-11-15T09:00:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Gurgl, AUT",
+          "location": "Levi, FIN",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -1576,6 +1563,19 @@
           "session": "Women's Slalom",
           "date": "2026-11-21",
           "start": "2026-11-21T09:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Gurgl, AUT",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "f81abc53ecf83ac37b91@sports-hub",
+          "name": "Gurgl World Cup",
+          "session": "Men's Slalom",
+          "date": "2026-11-22",
+          "start": "2026-11-22T09:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Gurgl, AUT",
@@ -1636,6 +1636,19 @@
           "stale_since": null
         },
         {
+          "uid": "80081265cc49b78a0170@sports-hub",
+          "name": "Beaver Creek World Cup",
+          "session": "Men's Downhill",
+          "date": "2026-12-04",
+          "start": "2026-12-04T18:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Beaver Creek, USA",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
           "uid": "ad1d52e2b87f0fd05d9f@sports-hub",
           "name": "Beaver Creek World Cup",
           "session": "Men's Giant Slalom",
@@ -1654,19 +1667,6 @@
           "session": "Men's Super G",
           "date": "2026-12-05",
           "start": "2026-12-05T17:30:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Beaver Creek, USA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "80081265cc49b78a0170@sports-hub",
-          "name": "Beaver Creek World Cup",
-          "session": "Men's Downhill",
-          "date": "2026-12-04",
-          "start": "2026-12-04T18:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Beaver Creek, USA",
@@ -1779,11 +1779,11 @@
           "stale_since": null
         },
         {
-          "uid": "6ed4e271a32771b8d787@sports-hub",
+          "uid": "42d44e576134862f5d7b@sports-hub",
           "name": "Val Gardena-Groeden Südtirol World Cup",
           "session": "Men's Downhill",
-          "date": "2026-12-17",
-          "start": "2026-12-17T11:00:00Z",
+          "date": "2026-12-19",
+          "start": "2026-12-19T12:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Gardena-Groeden Südtirol, ITA",
@@ -1792,11 +1792,11 @@
           "stale_since": null
         },
         {
-          "uid": "42d44e576134862f5d7b@sports-hub",
+          "uid": "6ed4e271a32771b8d787@sports-hub",
           "name": "Val Gardena-Groeden Südtirol World Cup",
           "session": "Men's Downhill",
-          "date": "2026-12-19",
-          "start": "2026-12-19T12:30:00Z",
+          "date": "2026-12-17",
+          "start": "2026-12-17T11:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Val Gardena-Groeden Südtirol, ITA",
@@ -1909,19 +1909,6 @@
           "stale_since": null
         },
         {
-          "uid": "56bf0db4f924c8d24934@sports-hub",
-          "name": "Bormio World Cup",
-          "session": "Men's Super G",
-          "date": "2026-12-29",
-          "start": "2026-12-29T10:30:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Bormio, ITA",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
           "uid": "95fb72eb8dc7d69116d4@sports-hub",
           "name": "Bormio World Cup",
           "session": "Men's Downhill",
@@ -1935,14 +1922,14 @@
           "stale_since": null
         },
         {
-          "uid": "caaae8caaca07ab36bcf@sports-hub",
-          "name": "Dachstein West / Gosau World Cup",
-          "session": "Women's Giant Slalom",
-          "date": "2026-12-28",
-          "start": "2026-12-28T09:00:00Z",
+          "uid": "56bf0db4f924c8d24934@sports-hub",
+          "name": "Bormio World Cup",
+          "session": "Men's Super G",
+          "date": "2026-12-29",
+          "start": "2026-12-29T10:30:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Dachstein West / Gosau, AUT",
+          "location": "Bormio, ITA",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -1953,6 +1940,19 @@
           "session": "Women's Slalom",
           "date": "2026-12-29",
           "start": "2026-12-29T09:00:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Dachstein West / Gosau, AUT",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "caaae8caaca07ab36bcf@sports-hub",
+          "name": "Dachstein West / Gosau World Cup",
+          "session": "Women's Giant Slalom",
+          "date": "2026-12-28",
+          "start": "2026-12-28T09:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Dachstein West / Gosau, AUT",
@@ -2039,11 +2039,11 @@
           "stale_since": null
         },
         {
-          "uid": "69b2397b80253e40365c@sports-hub",
+          "uid": "182e2c61b759d375c5e8@sports-hub",
           "name": "Adelboden World Cup",
-          "session": "Men's Slalom",
-          "date": "2027-01-10",
-          "start": "2027-01-10T09:30:00Z",
+          "session": "Men's Giant Slalom",
+          "date": "2027-01-09",
+          "start": "2027-01-09T09:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Adelboden, SUI",
@@ -2052,11 +2052,11 @@
           "stale_since": null
         },
         {
-          "uid": "182e2c61b759d375c5e8@sports-hub",
+          "uid": "69b2397b80253e40365c@sports-hub",
           "name": "Adelboden World Cup",
-          "session": "Men's Giant Slalom",
-          "date": "2027-01-09",
-          "start": "2027-01-09T09:30:00Z",
+          "session": "Men's Slalom",
+          "date": "2027-01-10",
+          "start": "2027-01-10T09:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Adelboden, SUI",
@@ -2078,11 +2078,11 @@
           "stale_since": null
         },
         {
-          "uid": "216661e974c8cbed9d5a@sports-hub",
+          "uid": "a8f5e2189316df59e5ca@sports-hub",
           "name": "Wengen World Cup",
-          "session": "Men's Slalom",
-          "date": "2027-01-17",
-          "start": "2027-01-17T09:00:00Z",
+          "session": "Men's Super G",
+          "date": "2027-01-14",
+          "start": "2027-01-14T11:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Wengen, SUI",
@@ -2096,6 +2096,19 @@
           "session": "Men's Downhill",
           "date": "2027-01-16",
           "start": "2027-01-16T11:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Wengen, SUI",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "216661e974c8cbed9d5a@sports-hub",
+          "name": "Wengen World Cup",
+          "session": "Men's Slalom",
+          "date": "2027-01-17",
+          "start": "2027-01-17T09:00:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Wengen, SUI",
@@ -2364,6 +2377,32 @@
           "stale_since": null
         },
         {
+          "uid": "45beaddf45e0e09d09f4@sports-hub",
+          "name": "Saalbach World Cup",
+          "session": "Men's Downhill",
+          "date": "2027-02-26",
+          "start": "2027-02-26T10:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Saalbach, AUT",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "a20fcd65b00133474286@sports-hub",
+          "name": "Saalbach World Cup",
+          "session": "Men's Super G",
+          "date": "2027-02-28",
+          "start": "2027-02-28T10:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Saalbach, AUT",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
           "uid": "0187601e2292bdfa9bc7@sports-hub",
           "name": "Garmisch-Partenkirchen World Cup",
           "session": "Women's Downhill",
@@ -2382,19 +2421,6 @@
           "session": "Men's Downhill",
           "date": "2027-02-27",
           "start": "2027-02-27T10:30:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Saalbach, AUT",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
-          "uid": "a20fcd65b00133474286@sports-hub",
-          "name": "Saalbach World Cup",
-          "session": "Men's Super G",
-          "date": "2027-02-28",
-          "start": "2027-02-28T10:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Saalbach, AUT",
@@ -2455,19 +2481,6 @@
           "stale_since": null
         },
         {
-          "uid": "e0f05959cc392c4520d2@sports-hub",
-          "name": "Kvitfjell World Cup",
-          "session": "Women's Super G",
-          "date": "2027-03-13",
-          "start": "2027-03-13T10:00:00Z",
-          "all_day": false,
-          "end_date": null,
-          "location": "Kvitfjell, NOR",
-          "tags": [],
-          "source": null,
-          "stale_since": null
-        },
-        {
           "uid": "f7d40a38ce58c0c0544c@sports-hub",
           "name": "Kvitfjell World Cup",
           "session": "Women's Downhill",
@@ -2481,14 +2494,14 @@
           "stale_since": null
         },
         {
-          "uid": "c93f486729ba637f40bb@sports-hub",
-          "name": "Are World Cup",
-          "session": "Men's Giant Slalom",
+          "uid": "e0f05959cc392c4520d2@sports-hub",
+          "name": "Kvitfjell World Cup",
+          "session": "Women's Super G",
           "date": "2027-03-13",
-          "start": "2027-03-13T08:30:00Z",
+          "start": "2027-03-13T10:00:00Z",
           "all_day": false,
           "end_date": null,
-          "location": "Are, SWE",
+          "location": "Kvitfjell, NOR",
           "tags": [],
           "source": null,
           "stale_since": null
@@ -2499,6 +2512,19 @@
           "session": "Men's Slalom",
           "date": "2027-03-14",
           "start": "2027-03-14T08:30:00Z",
+          "all_day": false,
+          "end_date": null,
+          "location": "Are, SWE",
+          "tags": [],
+          "source": null,
+          "stale_since": null
+        },
+        {
+          "uid": "c93f486729ba637f40bb@sports-hub",
+          "name": "Are World Cup",
+          "session": "Men's Giant Slalom",
+          "date": "2027-03-13",
+          "start": "2027-03-13T08:30:00Z",
           "all_day": false,
           "end_date": null,
           "location": "Are, SWE",
@@ -2613,7 +2639,7 @@
       ]
     },
     "snowboard": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "50fb98f3d5c5631feb65@sports-hub",
@@ -3671,7 +3697,7 @@
       ]
     },
     "freestyle": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "3fcdfb3d571a4674db25@sports-hub",
@@ -5436,7 +5462,7 @@
       ]
     },
     "wec": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "a46cff9cfa07cd0a0a6e@sports-hub",
@@ -5571,7 +5597,7 @@
       ]
     },
     "sailgp": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "f88e8cbdde06ce9e132e@sports-hub",
@@ -5677,7 +5703,7 @@
       ]
     },
     "curling-ca": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "01d42fdce52ee7e39193@sports-hub",
@@ -5835,7 +5861,7 @@
       ]
     },
     "curling-intl": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "229d89cff60e6fb2f2aa@sports-hub",
@@ -5983,7 +6009,7 @@
       ]
     },
     "pwhl": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "2766fd2da7645e72d5c9@sports-hub",
@@ -8328,7 +8354,7 @@
       ]
     },
     "swimming": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "ec5d5dfc5eda567f62de@sports-hub",
@@ -8398,7 +8424,7 @@
       ]
     },
     "diving": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "2581d58c1e6c352a7614@sports-hub",
@@ -8455,7 +8481,7 @@
       ]
     },
     "motogp": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "ee0fe0208cb0270c90ee@sports-hub",
@@ -9617,7 +9643,7 @@
       ]
     },
     "ireland-rugby/season": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "d419a8db26e2e7963985@sports-hub",
@@ -9731,7 +9757,7 @@
       ]
     },
     "all-blacks": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "57b151141c281a4021ae@sports-hub",
@@ -9788,7 +9814,7 @@
       ]
     },
     "speed-skating": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "4f5b22e5458f3923c03f@sports-hub",
@@ -9897,7 +9923,7 @@
       ]
     },
     "short-track": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "f956c00db6efc8f660c8@sports-hub",
@@ -10019,7 +10045,7 @@
       ]
     },
     "gymnastics": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "b553c1c00438d2b28ec9@sports-hub",
@@ -10195,7 +10221,7 @@
       ]
     },
     "world-skate": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "8281b2d5b95e36200f1e@sports-hub",
@@ -10226,7 +10252,7 @@
       ]
     },
     "diamond-league": {
-      "fetched_on": "2026-12-28",
+      "fetched_on": "2026-12-31",
       "events": [
         {
           "uid": "a7cb44d807823fb67de0@sports-hub",
